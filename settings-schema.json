@@ -1,0 +1,17 @@
+{
+    "api-key": {
+        "type": "entry",
+        "default": "",
+        "description": "DeepSeek API key",
+        "tooltip": "Get one at https://platform.deepseek.com/api_keys"
+    },
+    "refresh-interval": {
+        "type": "spinbutton",
+        "default": 15,
+        "min": 1,
+        "max": 60,
+        "step": 1,
+        "units": "minutes",
+        "description": "Refresh interval"
+    }
+}

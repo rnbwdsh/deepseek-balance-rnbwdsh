@@ -1,0 +1,6 @@
+{
+    "uuid": "deepseek-balance@rnbwdsh",
+    "name": "DeepSeek Balance",
+    "description": "Shows your DeepSeek API account balance on the panel",
+    "max-instances": 1
+}
